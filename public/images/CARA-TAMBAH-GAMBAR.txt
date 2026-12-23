@@ -1,0 +1,36 @@
+===================================================================
+PANDUAN MENAMBAH GAMBAR & PIAGAM ASLI — PORTOFOLIO 3D AL KINDI
+===================================================================
+
+Format gambar yang didukung otomatis: .png, .jpg, .jpeg, .webp
+(Cukup samakan nama file depannya, tidak perlu rename ekstensi!)
+
+1. PIAGAM / SERTIFIKAT PENGHARGAAN (folder: public/images/certificates/)
+   Taruh scan / foto piagam asli Anda di folder certificates/ dengan nama:
+   - itcc-cert        -> Piagam Top 2 Winner IoT ITCC 2026 (Udayana)
+   - edutalk-cert     -> Piagam Runner-Up & Gold Medal Edutalk Fair 2026 (UNDIP)
+   - nestle-cert      -> Piagam Top 20 Nestlé Sustainability Case
+   - ingenic-cert     -> Piagam Finalist INGENIC 2026 (UPI)
+   - ecovation-cert   -> Piagam Semi-Finalist EcoVation 2026 (BINUS)
+   - psyacelebrain-cert -> Piagam Runner-Up Psyacelebrain Speech (USU)
+   - technocorner-cert -> Piagam Semi-Finalist Technocorner IoT
+   - pospek-cert      -> Piagam 3rd Winner POSPEK 2024
+   (4 piagam pertama akan OTOMATIS terpajang di bingkai kaca 3D dinding Awards!)
+
+2. RUANGAN 3D & PROFIL (folder: public/images/)
+   - profile          -> Foto profil & layar HP 3D
+   - monitor-main     -> Layar monitor utama 3D (landscape)
+   - monitor-side     -> Layar monitor vertikal 3D
+   - poster-icsmech   -> Bingkai kaca poster ICSMech 2026
+   - icsmech-photo    -> Foto presentasi ICSMech 2026
+   - pinboard-1 s/d 5 -> 5 foto tertempel di papan gabus 3D
+
+3. FOTO PROYEK (folder: public/images/projects/)
+   sukajalan, fire-line-follower, inspira, zen-orb, rpi-rl, jejakbaca,
+   pmki-solar, trisula-lora, smart-tauge, karakuri-pneumatic, simak,
+   tangiblock, smart-watering, himatronika-media, nilambara,
+   serdos-youtube, manbase
+
+4. FOTO BUKTI KOMPETISI (folder: public/images/competitions/)
+   itcc, itcc-proof, edutalk, edutalk-proof, nestle, nestle-proof,
+   ingenic, ingenic-proof, ecovation, psyacelebrain, technocorner, pospek

@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Local env & logs
+.env
+.env.local
+npm-debug.log*
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Exported deployment archives
+*.zip
