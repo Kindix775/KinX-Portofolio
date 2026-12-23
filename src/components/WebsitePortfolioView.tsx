@@ -4,7 +4,7 @@ import {
   Box,
   Sun,
   Moon,
-  Printer,
+  Download,
   Mail,
   Phone,
   ExternalLink,
@@ -335,14 +335,16 @@ export const WebsitePortfolioView: React.FC<WebsitePortfolioViewProps> = ({
                   )}
                 </button>
 
-                <button
-                  onClick={() => window.print()}
-                  className={`hidden md:inline-flex items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-medium transition ${cardBg}`}
-                  title="Print / Save PDF CV"
+                <a
+                  href={PROFILE.cvUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className={`hidden md:inline-flex items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-medium transition ${cardBg} hover:opacity-85`}
+                  title="Buka / Unduh CV Resmi (PDF)"
                 >
-                  <Printer className="h-3.5 w-3.5" />
-                  <span>Print CV</span>
-                </button>
+                  <Download className="h-3.5 w-3.5" />
+                  <span>CV (PDF)</span>
+                </a>
 
                 <button
                   onClick={onToggleNight}
@@ -420,6 +422,14 @@ export const WebsitePortfolioView: React.FC<WebsitePortfolioViewProps> = ({
                 <Box className="h-3.5 w-3.5" />
                 Walk Inside 3D Studio
               </button>
+              <a
+                href={PROFILE.cvUrl}
+                download="CV-Reifana-Muhamad-Al-Kindi.pdf"
+                className={`inline-flex items-center gap-1.5 rounded-xl border px-4 py-2.5 text-xs font-semibold transition ${cardBg} hover:opacity-85`}
+              >
+                <Download className="h-3.5 w-3.5" />
+                Download CV (PDF)
+              </a>
               <a
                 href={`mailto:${PROFILE.email}`}
                 className={`inline-flex items-center gap-1.5 rounded-xl border px-4 py-2.5 text-xs font-medium transition ${cardBg} hover:opacity-85`}

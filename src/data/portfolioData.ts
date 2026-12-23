@@ -137,6 +137,7 @@ export const PROFILE = {
   fullName: 'Reifana Muhamad Al Kindi',
   shortName: 'Kindi',
   avatar: '/images/profile.jpg',
+  cvUrl: '/CV-Reifana-Muhamad-Al-Kindi.pdf',
   role: 'Mechatronics & AI Engineer · IoT & Embedded Systems',
   university: 'Universitas Pendidikan Indonesia (UPI), Purwakarta Campus',
   degree: 'Bachelor of Engineering: Mechatronics and Artificial Intelligence',

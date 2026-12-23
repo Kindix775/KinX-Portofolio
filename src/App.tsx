@@ -5,6 +5,7 @@ import {
   Moon,
   RotateCcw,
   FileText,
+  Download,
   Eye,
   EyeOff,
   Home,
@@ -174,6 +175,17 @@ export default function App() {
               </>
             )}
           </button>
+
+          <a
+            href={PROFILE.cvUrl}
+            target="_blank"
+            rel="noreferrer"
+            className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-medium shadow-sm backdrop-blur-xl transition hover:opacity-90 ${hudGlass}`}
+            title="Buka / Download CV Resmi (PDF)"
+          >
+            <Download className="h-3.5 w-3.5" />
+            <span className="hidden sm:inline">CV PDF</span>
+          </a>
 
           <button
             onClick={openMonitorWebsite}
